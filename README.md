@@ -1,31 +1,22 @@
-# Name the Final Boss — syukuran entry
+# Vaelgorath the Ending
 
-[![Name the Final Boss](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
-[![Rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/berkahmuse/makefun-finalboss-1202-syukuran/rank.svg)](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
-[![Reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/berkahmuse/makefun-finalboss-1202-syukuran/reward.svg)](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
+[![make.fun](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d.svg)](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d)
+[![rank](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/berkahmuse/makefun-finalboss-1202-syukuran/rank.svg)](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d)
+[![reward](https://make.fun/badge/u-shino-name-the-final-boss-bba81f6d/berkahmuse/makefun-finalboss-1202-syukuran/reward.svg)](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d)
 
-Entry for the [Name the Final Boss](https://make.fun/competitions/u-shino-name-the-final-boss-bba81f6d)
-bounty on [make.fun](https://make.fun): one short original boss name,
-60 characters or fewer, and nothing else.
-
-## The name
+My entry for [Name the Final Boss](https://make.fun/c/u-shino-name-the-final-boss-bba81f6d)
+on make.fun: a single boss name, short enough to fear.
 
 > Vaelgorath the Ending
 
-21 characters, three words. The hard consonants carry when the name
-is spoken aloud, and the title does the final-encounter work:
-this is not another monster in the dungeon, it is the ending of the
-game given a body, so beating it and finishing the story are the
-same act.
+Three words. Say it slowly and it sounds like a door closing on the
+whole game: not a monster guarding the ending, but the ending itself,
+standing up to fight you. The name needs no lore dump behind it; the
+title already tells the player what losing means.
 
-## How it works
+`main.py` checks the gate first (1 to 60 characters, one line), then
+writes the name to `/output/entry.txt` with no trailing newline and
+reads it back to confirm the bytes. No input, no network, no random
+choices: the same 21 characters every run.
 
-`main.py` writes the name to `/output/entry.txt` (no trailing
-newline, so the file holds exactly the 21 characters). Fully
-deterministic — a constant name, no input, no network, no
-randomness — and it checks the gate (1–60 characters, one non-blank
-line) before writing, then verifies the written bytes match.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+MIT licensed, see `LICENSE`.
