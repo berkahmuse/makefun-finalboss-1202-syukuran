@@ -1,13 +1,13 @@
 """Name the Final Boss entry for @syukuran.
 
-Writes one boss name (33 characters) to /output/entry.txt.
+Writes one boss name (21 characters) to /output/entry.txt.
 
-The name: Vaelgorath, the Ending Made Flesh. The hard consonants carry
-when spoken aloud, and the title does the final-encounter work in four
-words: this is not another monster in the dungeon, it is the ending of
-the game given a body, so beating it and finishing the story are the
-same act. No backstory is needed and none is offered; the name is the
-whole entry, exactly as the gate asks.
+The name: Vaelgorath the Ending. Three words, per the brief. The hard
+consonants carry when spoken aloud, and the title does the
+final-encounter work: this is not another monster in the dungeon, it
+is the ending of the game given a body, so beating it and finishing
+the story are the same act. No backstory is needed and none is
+offered; the name is the whole entry, exactly as the gate asks.
 
 Deterministic by design: a constant name, no input, no network, no
 randomness. main() checks the gate (UTF-8, 1-60 characters, one
@@ -19,7 +19,7 @@ import os
 import sys
 from pathlib import Path
 
-ENTRY = "Vaelgorath, the Ending Made Flesh"
+ENTRY = "Vaelgorath the Ending"
 MAX_CHARS = 60
 
 
